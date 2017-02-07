@@ -1,3 +1,3 @@
 # Topics
 
-[[gpg: GNU Privacy Guard|gpg]]
+[[GPG: GNU Privacy Guard|GPG]]
