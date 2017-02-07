@@ -9,6 +9,10 @@ We will be using gpg from Cygwin (see other topics later about how to load this.
 
 ## Generate a GPG key
 
-gpg --gen-key
+Type the following in a Cygwin shell (The computer prompts are in bold type.  Some questions only require you to hit the &lt;enter&gt; key.):
+
+**$** gpg --gen-key<br/>
+**<span style="color:green">Your selection?</span>** &lt;enter&gt;
+
 
 
