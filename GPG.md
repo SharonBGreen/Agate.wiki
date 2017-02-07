@@ -12,7 +12,12 @@ We will be using gpg from Cygwin (see other topics later about how to load this.
 Type the following in a Cygwin shell (The computer prompts are in bold type.  Some questions only require you to hit the &lt;enter&gt; key.):
 
 **$** gpg --gen-key<br/>
-**<span style="color:green">Your selection?</span>** &lt;enter&gt;
+**Your selection?** &lt;enter&gt;<br/>
+**What keysize do you want? (2048)** 4096<br/>
+**Key is valid for? (0)** &lt;enter&gt;<br/>
+**Is this correct? (y/N)** y<br/>
+**Real name:** _Sharon Green_<br/>
+**Email address:** _your-email@gmail.com_<br/>
 
 
 
