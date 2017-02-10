@@ -30,7 +30,21 @@ After a minute or so GPG will show you the new key it made:
     uid                  Sharon Green (Sharon's Key #1) <your-email@gmail.com>
     sub   4096R/42376CC8 2017-02-07
 
+## Configure GPG to show long key formats
 
+**$** vi ~/.gnupg/gpg.conf<br/>
+Add the following to the end of the file:
 
+    keyid-format long
 
+Exit vi
 
+**$** gpg -k
+
+GPG will show you the key in long format:
+
+    /home/Owner/.gnupg/pubring.gpg
+    ------------------------------
+    pub   4096R/649942D9764B596D 2017-02-07
+    uid                          Sharon Green (Sharon's Key #1) <your-email@gmail.com>
+    sub   4096R/1F23018242376CC8 2017-02-07
